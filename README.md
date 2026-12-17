@@ -1,5 +1,7 @@
 # Open Interoperability
 
+[Français](README.fr.md) · [Architecture](ARCHITECTURE.md) · [Portfolio](https://github.com/sgab31)
+
 **Research on cooperation across independent systems**
 
 This research explores how independent communities can discover initiatives, express needs and share resources without surrendering control of their infrastructure.
