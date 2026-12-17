@@ -15,3 +15,7 @@ Comparer standards et implémentations, définir des contrats d'échange minimau
 Hors-Circuit est un terrain d'expérimentation en bêta privée. Les échanges entre réseaux restent un axe de recherche, non un protocole de fédération livré.
 
 Vitrine documentaire uniquement. [État](STATUS.md) · [Feuille de route](ROADMAP.md).
+
+## Recherche et conception
+
+- [Un contrat commun, pas un système unique](research/contrat-echange-sga.md)
