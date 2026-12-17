@@ -19,3 +19,7 @@ Compare existing standards and implementations, define minimal exchange contract
 This is a public documentation showcase. It does not contain the private implementation or a runnable release. See [status](STATUS.md) and [roadmap](ROADMAP.md).
 
 [Demonstration and verification / Démonstration et vérification](DEMONSTRATION.md)
+
+## Research and design notes / Recherche et conception
+
+- [Un contrat commun, pas un système unique](research/contrat-echange-sga.md) (FR)
