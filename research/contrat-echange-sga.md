@@ -53,3 +53,21 @@ Validation des versions et formats, idempotence des réimports (couple producteu
 Le nom, les champs et vocabulaires restent à entériner. Les adaptateurs, tests d'intégration et déploiements ne sont pas attestés. Un test bilatéral ne démontrerait pas une compatibilité universelle. Comparer les standards existants avant toute prétention à la normalisation.
 
 Voir aussi [protocole d'expérimentation](../DEMONSTRATION.md).
+
+## Exemple d'échange fictif et architecture
+
+```mermaid
+flowchart LR
+  V[Outil de veille autonome] --> X[Enveloppe versionnée]
+  X --> I[Validation import]
+  I --> K[Corpus local]
+  K --> E[Parcours pédagogique autonome]
+```
+
+Un outil de veille transmet une ressource documentaire fictive à un outil d'apprentissage. Le destinataire conserve les références originales et vérifie les champs, la version et l'empreinte avant import. Il décide ensuite de son usage pédagogique selon ses propres règles. La ressource reçue ne devient pas automatiquement une connaissance validée ni une compétence acquise.
+
+## Validation et évolution
+
+Tester successivement un import valide, un réimport identique, une collision d'identifiant et une empreinte erronée. Un projet peut refuser un type ou une version qu'il ne comprend pas. Évaluer ensuite les besoins de consentement, retrait, contrôle d'accès et évolution du vocabulaire selon les usages réels. Le contrat ne définit pas de stockage partagé, de transport obligatoire ni de politique d'autorisation universelle.
+
+Ce schéma est dérivé de la proposition du 31 octobre ; les échanges réels et l'adéquation aux standards existants restent à démontrer.
